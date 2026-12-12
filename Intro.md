@@ -86,3 +86,102 @@ Culture change must be supported from the top and embraced throughout the organi
 - Shared responsibility, transparency and faster feedback.
 
 ---
+
+# Traditional Waterfall Model
+
+## 1. Waterfall Approach
+- Sequential development phases:
+  Requirements → Design → Coding → Integration → Testing → Deployment.
+- Each phase must finish before the next begins.
+- Teams generally work independently.
+
+## 2. Problems with Waterfall
+- No flexibility for changing requirements.
+- Late identification of bugs and integration issues.
+- High cost of fixing mistakes.
+- Information loss during phase handoffs.
+- Long delivery cycles and delays.
+- High deployment risk.
+
+## 3. Traditional Dev-Ops Relationship
+- Developers build the application and hand it over to Operations.
+- Operations has limited knowledge of the code.
+- Operations handles deployment and production maintenance.
+- Both teams work in separate silos.
+
+## 4. Key Takeaway
+Waterfall creates delays, expensive late changes, and communication gaps. DevOps solves these problems through continuous collaboration between Development and Operations.
+
+---
+
+# Agile Development and Its Evolution into DevOps
+
+## 1. Extreme Programming (XP)
+- Introduced by **Kent Beck in 1996**.
+- One of the earliest Agile methodologies.
+- Uses short feedback loops to improve software quality.
+- Focuses on rapid customer feedback and continuous iteration.
+- Practices include Pair Programming and Unit Testing.
+
+### Feedback Loops
+- Release planning – Months
+- Iteration planning – Weeks
+- Acceptance testing – Days
+- Stand-up meetings – Daily
+- Pair programming – Hourly
+- Unit testing – Minutes
+- Programming – Seconds
+
+## 2. Agile Manifesto (2001)
+Created by 17 software developers in Snowbird, Utah.
+
+Four core values:
+1. Individuals and interactions over processes and tools.
+2. Working software over comprehensive documentation.
+3. Customer collaboration over contract negotiation.
+4. Responding to change over following a plan.
+
+## 3. Key Principles of Agile
+- Self-organizing, cross-functional teams.
+- Adaptive planning.
+- Incremental development using Sprints.
+- Early and continuous delivery.
+- Customer collaboration.
+- Continuous improvement.
+- Flexible response to changing requirements.
+
+## 4. Why Agile Alone Is Not Enough
+- Agile improved Development but did not address Operations.
+- Developers worked in short sprints but Operations remained slow.
+- Infrastructure provisioning required tickets and long waiting periods.
+- This created delays in software deployment.
+
+## 5. Two-Speed IT
+Two different speeds of IT operations:
+
+- **Slow Speed:** Requesting company resources through IT tickets.
+- **Fast Speed:** Developers obtaining resources directly from cloud platforms.
+
+### Shadow IT
+When employees bypass the organization's IT department and independently use external IT resources without its knowledge or control.
+
+## 6. Connection Between Agile and DevOps
+- Extreme Programming paved the way for Agile.
+- Agile improved software development through collaboration and iteration.
+- DevOps extends these principles to Operations.
+- DevOps aims to eliminate delays between development and deployment.
+
+---
+
+# Devops - History
+
+- 2007: Patrick Debois recognized the disconnect between development and operations teams and sought a better way to collaborate, starting the DevOps movement.
+- 2008: Andrew Clay Shafer organized a "birds of a feather" meeting on Agile Infrastructure at the Agile Conference, which Patrick Debois attended, sparking early DevOps discussions.
+- 2009: John Allspaw gave a talk on frequent deployments at Flickr, gaining attention for DevOps practices.
+- October 2009: The first DevOpsDays conference was held in Ghent, Belgium by Patrick Debois, where the term "DevOps" was first used.
+- 2010: Jez Humble and David Farley published "Continuous Delivery," outlining principles for rapid, automated software delivery.
+- 2013: Gene Kim, Kevin Behr, and George Spafford published "The Phoenix Project," applying lean manufacturing principles to IT and software delivery.
+- 2015: Nicole Forsgren, Gene Kim, and Jez Humble founded DORA, producing influential DevOps research called the State of DevOps Report.
+- 2016: The "DevOps Handbook" was published by Gene Kim, Jez Humble, Patrick Debois, and John Willis, providing practical guidance on DevOps implementation
+
+---
