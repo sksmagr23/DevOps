@@ -6,6 +6,7 @@
   <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
   <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/responsive.css' | relative_url }}">
 </head>
 <body>
   <header class="navbar">
@@ -30,7 +31,7 @@
     document.addEventListener('DOMContentLoaded', function () {
       var prose = document.getElementById('prose-body');
       var toc = document.getElementById('toc');
-      prose.querySelectorAll('h2, h3').forEach(function (heading, index) {
+      prose.querySelectorAll('h1, h2, h3').forEach(function (heading, index) {
         if (!heading.id) heading.id = 'heading-' + index;
         var link = document.createElement('a');
         link.href = '#' + heading.id;
