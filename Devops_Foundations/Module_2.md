@@ -1,14 +1,6 @@
-## Index
-
-- [Social Coding and Pair Programming](#social-coding-and-pair-programming)
-- [Git Feature Branch Workflow](#git-feature-branch-workflow)
-- [Working in Small Batches and Single Piece Flow](#working-in-small-batches-and-single-piece-flow)
-- [Minimum Viable Product (MVP) in DevOps](#minimum-viable-product-mvp-in-devops)
-- [Test-Driven Development (TDD)](#test-driven-development-tdd)
-- [Behavior Driven Development (BDD)](#behavior-driven-development-bdd)
-- [Benefits of BDD](#benefits-of-bdd)
-- [Cloud Native Microservices](#cloud-native-microservices)
-- [Designing for Failure](#designing-for-failure)
+---
+title: Module 2
+---
 
 ---
 

@@ -1,0 +1,20 @@
+title: DevOps
+description: Practical notes on DevOps
+url: "https://sksmagr23.github.io"
+baseurl: "/DevOps"
+lang: en-US
+markdown: kramdown
+theme: null
+permalink: pretty
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

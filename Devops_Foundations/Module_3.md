@@ -1,10 +1,6 @@
-## Index
-
-- [Taylorism - Working in Silos](#taylorism---working-in-silos)
-- [Software Engineering vs Civil Engineering](#software-engineering-vs-civil-engineering)
-- [Required DevOps Behaviors](#required-devops-behaviors)
-- [Infrastructure as Code, Ephemeral Infrastructure, and Immutable Delivery](#infrastructure-as-code-ephemeral-infrastructure-and-immutable-delivery)
-- [CI/CD](#cicd)
+---
+title: Module 3 
+---
 
 ---
 
@@ -125,7 +121,7 @@
 - Automated deployment directly to production.
 - Extends continuous delivery by automating production deployment.
 
-> ![CI_CD.png](../Intro/CI_CD.png)
+> ![CI/CD pipeline diagram](../CI_CD.png)
 
 ## Managing Risk in DevOps
 - Increase rate of change rather than avoid change.

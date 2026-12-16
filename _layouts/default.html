@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en-US' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <title>{{ page.title | default: site.title | escape }}</title>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  </head>
+  <body>
+    <div class="site-shell">
+      {% include sidebar.html %}
+      <main class="content" id="main-content">
+        <div class="content-inner">
+          {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+          {% if page.title %}<h1 class="page-title">{{ page.title }}</h1>{% endif %}
+          {{ content }}
+        </div>
+      </main>
+    </div>
+    <script>
+      (function () {
+        var toc = document.getElementById('page-toc');
+        var list = toc && toc.querySelector('.toc-list');
+        var headings = document.querySelectorAll('.content-inner h1, .content-inner h2, .content-inner h3');
+        if (!toc || !list || !headings.length) return;
+
+        Array.prototype.forEach.call(headings, function (heading) {
+          if (!heading.id) return;
+          var item = document.createElement('li');
+          item.className = 'toc-' + heading.tagName.toLowerCase();
+          var link = document.createElement('a');
+          link.href = '#' + heading.id;
+          link.textContent = heading.textContent;
+          item.appendChild(link);
+          list.appendChild(item);
+        });
+
+        if (list.children.length) toc.hidden = false;
+      }());
+    </script>
+  </body>
+</html>

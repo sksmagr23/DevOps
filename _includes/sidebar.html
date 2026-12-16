@@ -1,0 +1,30 @@
+<aside class="sidebar" aria-label="Course navigation">
+  <a class="brand" href="{{ '/' | relative_url }}">
+    <span class="brand-mark" aria-hidden="true">⌘</span>
+    <span>{{ site.title }}</span>
+  </a>
+
+  <nav>
+    <p class="nav-label">Notes index</p>
+    <ol class="nav-list">
+      {% assign note_pages = site.pages | sort: "path" %}
+      {% for note in note_pages %}
+        {% if note.path != "index.md" and note.nav_exclude != true %}
+          <li>
+            <a class="nav-link{% if page.url == note.url %} is-active{% endif %}" href="{{ note.url | relative_url }}">
+              <span>{{ note.title | default: note.basename }}</span>
+              <small>{{ note.dir | remove_first: '/' | replace: '/', ' · ' }}</small>
+            </a>
+          </li>
+        {% endif %}
+      {% endfor %}
+    </ol>
+  </nav>
+
+  <section class="page-toc" id="page-toc" hidden aria-label="On this page">
+    <p class="nav-label">On this page</p>
+    <ol class="toc-list"></ol>
+  </section>
+
+  <div class="sidebar-footer">Readable notes for building better delivery systems.</div>
+</aside>

@@ -1,10 +1,6 @@
-## Index
-
-- [DevOps – Introduction](#devops--introduction)
-- [DevOps – Essential Characteristics](#devops--essential-characteristics)
-- [Traditional Waterfall Model](#traditional-waterfall-model)
-- [Agile Development and Its Evolution into DevOps](#agile-development-and-its-evolution-into-devops)
-- [Devops - History](#devops---history)
+---
+title: Module 1
+---
 
 ---
 
@@ -195,3 +191,4 @@ When employees bypass the organization's IT department and independently use ext
 - 2016: The "DevOps Handbook" was published by Gene Kim, Jez Humble, Patrick Debois, and John Willis, providing practical guidance on DevOps implementation
 
 ---
+

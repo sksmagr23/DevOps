@@ -1,11 +1,6 @@
-## Index
-
-- [Organizing for DevOps](#organizing-for-devops)
-- [Consequences and Organizational DevOps Objective](#consequences-and-organizational-devops-objective)
-- [Measuring DevOps](#measuring-devops)
-- [Vanity vs. Actionable Metrics](#vanity-vs-actionable-metrics)
-- [Measuring Team Culture in DevOps](#measuring-team-culture-in-devops)
-- [Site Reliability Engineering (SRE) vs DevOps](#site-reliability-engineering-sre-vs-devops)
+---
+title: Module 4
+---
 
 ---
 
@@ -140,3 +135,4 @@
 - Platform as a Service (PaaS) is important for DevOps teams.
 
 ---
+
