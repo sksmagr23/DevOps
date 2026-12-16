@@ -121,7 +121,7 @@ title: Module 3
 - Automated deployment directly to production.
 - Extends continuous delivery by automating production deployment.
 
-> ![CI/CD pipeline diagram](../CI_CD.png)
+> ![CI/CD pipeline diagram]({{ '/Devops_Foundations/CI_CD.png' | relative_url }})
 
 ## Managing Risk in DevOps
 - Increase rate of change rather than avoid change.

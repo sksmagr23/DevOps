@@ -8,18 +8,21 @@ description: Notes on DevOps culture, Agile delivery, infrastructure, CI/CD, met
 
 A collection of practical notes on building collaborative, automated, and resilient delivery systems.
 
+## Notes
+
 {% assign note_pages = site.pages | sort: "path" %}
-{% for note in note_pages %}
-{% if note.path != "index.md" and note.nav_exclude != true %}
-{% assign folder = note.dir | remove: '/' | default: 'Root' %}
-{% if folder != current_folder %}
-{% if current_folder != '' %}</ul>{% endif %}
-{% assign current_folder = folder %}
-### {{ folder }}
+{% assign folders = note_pages | group_by_exp: "note", "note.dir" %}
+{% for folder in folders %}
+{% if folder.name != "/" %}
+{% assign folder_name = folder.name | remove: "/" %}
+### {{ folder_name }}
 <ul class="topic-index">
-{% endif %}
+{% for note in folder.items %}
+{% if note.path != "index.md" and note.nav_exclude != true %}
   <li><a href="{{ note.url | relative_url }}">{{ note.title | default: note.basename }}</a></li>
 {% endif %}
 {% endfor %}
 </ul>
+{% endif %}
+{% endfor %}
 
