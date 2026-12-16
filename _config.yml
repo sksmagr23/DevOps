@@ -1,11 +1,18 @@
-title: DevOps
-description: Practical notes on DevOps
+title: DevOps Notes
+description: DevOps culture, delivery, infrastructure, CI/CD, and reliability notes.
 url: "https://sksmagr23.github.io"
 baseurl: "/DevOps"
 lang: en-US
 markdown: kramdown
+highlighter: rouge
 theme: null
 permalink: pretty
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    disable: true
 
 exclude:
   - Gemfile
