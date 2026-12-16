@@ -11,10 +11,10 @@ A collection of practical notes on building collaborative, automated, and resili
 ## Notes
 
 {% assign note_pages = site.pages | sort: "path" %}
-{% assign folders = note_pages | group_by_exp: "note", "note.dir" %}
+{% assign folders = note_pages | group_by_exp: "note", "note.path | split: '/' | first" %}
 {% for folder in folders %}
-{% if folder.name != "/" %}
-{% assign folder_name = folder.name | remove: "/" %}
+{% if folder.name != "/" and folder.name != "index.md" %}
+{% assign folder_name = folder.name | default: "Root" %}
 ### {{ folder_name }}
 <ul class="topic-index">
 {% for note in folder.items %}
